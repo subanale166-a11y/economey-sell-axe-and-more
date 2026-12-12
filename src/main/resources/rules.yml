@@ -1,0 +1,10 @@
+file-version: 1
+# Opens as a book with /rules. Each line under "pages" is one page.
+# Use \n for a new line. Colors use & codes (&0 = black text, &4 = dark red, &l = bold).
+# A page fits about 14 lines. After editing, run /eco reload.
+title: "Server Rules"
+author: "Staff"
+pages:
+  - "&l&nServer Rules&r\n\n&41. No hacking&0\nNo cheats, x-ray, hacked clients or macros.\n\n&42. No spamming&0\nDon't flood chat or repeat the same message.\n\n&43. No promoting&0\nNo ads for other servers, Discord invites or websites."
+  - "&44. Be respectful&0\nNo harassment, hate speech, threats or toxic behavior.\n\n&45. No exploits&0\nDon't abuse bugs or duplicate items. Report them to staff.\n\n&46. No scamming&0\nDon't trick players in trades, /ah or orders."
+  - "&47. Listen to staff&0\nStaff decisions are final.\n\n&48. Keep it clean&0\nNo inappropriate builds, skins or names.\n\n&cBreaking the rules can get you muted or banned."

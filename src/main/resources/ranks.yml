@@ -1,0 +1,19 @@
+file-version: 2
+# Ranks go from lowest to highest (top to bottom). A kit needs its rank or a higher one.
+# Give a rank in game:  /rank set <player> <rank>
+ranks:
+  default:
+    display: "&7Default"
+    chat-prefix: "&7[Default] &r"
+  vip:
+    display: "&aVIP"
+    chat-prefix: "&a[VIP] &r"
+  mvp:
+    display: "&bMVP"
+    chat-prefix: "&b[MVP] &r"
+  media:
+    display: "&dMedia"
+    chat-prefix: "&d[Media] &r"
+  owner:
+    display: "&4&lOwner"
+    chat-prefix: "&4&l[OWNER] &r"

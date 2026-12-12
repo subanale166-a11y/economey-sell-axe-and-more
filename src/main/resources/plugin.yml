@@ -1,0 +1,99 @@
+name: EconomySMP
+version: '${project.version}'
+main: com.example.economysmp.EconomySMP
+api-version: '26.2'
+description: Economy, shops, ranks, kits, auction house, orders, homes, spawners, spawn and AFK zone.
+commands:
+  balance:
+    description: Check your balance
+    aliases: [bal, money]
+  pay:
+    description: Pay another player
+    usage: /pay <player> <amount>
+  payshards:
+    description: Send shards to another player
+    usage: /payshards <player> <amount>
+  sell:
+    description: Open the sell shop
+  sellaxe:
+    description: Give a Sell Axe
+    usage: /sellaxe [player]
+    permission: economysmp.admin
+  sellprice:
+    description: Change what items sell for
+    aliases: [setprice]
+    usage: /sellprice <set|remove|default|info|list> ...
+    permission: economysmp.admin
+  worth:
+    description: See what the item in your hand sells for
+  shop:
+    description: Open the buy shop
+  shardshop:
+    description: Open the shard shop
+    aliases: [shards, shardsshop]
+  spawnershop:
+    description: Open the spawner shop (shards)
+  ah:
+    description: Auction house
+    aliases: [auction]
+    usage: /ah  or  /ah sell <price>
+  orders:
+    description: Player buy orders
+    aliases: [order]
+    usage: /orders  or  /orders create <item> <amount> <price each>
+  kit:
+    description: Open the kits menu
+    aliases: [kits]
+    usage: /kit  or  /kit <name>
+  ranks:
+    description: Rank shop - buy ranks with shards
+    aliases: [rankshop, buyrank]
+    usage: /ranks  or  /ranks <rank>
+  rank:
+    description: View or set ranks
+    usage: /rank list  or  /rank set <player> <rank>
+  spawn:
+    description: Teleport to spawn
+  setspawn:
+    description: Set the spawn point
+    permission: economysmp.admin
+  afk:
+    description: Teleport to the AFK zone (1 shard per minute)
+  setafk:
+    description: Set the AFK zone
+    permission: economysmp.admin
+  sethome:
+    description: Set a home
+    usage: /sethome [name]
+  home:
+    description: Teleport to a home
+    usage: /home [name]
+  delhome:
+    description: Delete a home
+    usage: /delhome [name]
+  homes:
+    description: Open your homes menu
+  buyhome:
+    description: Buy an extra home slot with shards
+  scoreboard:
+    description: Edit the sidebar scoreboard
+    aliases: [sb]
+    usage: /scoreboard <list|title|add|set|remove>
+    permission: economysmp.admin
+  hopperspeed:
+    description: Change hopper speed (needs a restart)
+    usage: /hopperspeed [transfer|check|amount] <number>
+    permission: economysmp.admin
+  commands:
+    description: List all plugin commands
+    aliases: [cmds, smphelp]
+  rules:
+    description: Read the server rules
+    aliases: [rule]
+  eco:
+    description: Admin economy command
+    usage: /eco <give|take|set> <money|shards> <player> <amount>  or  /eco reload
+    permission: economysmp.admin
+permissions:
+  economysmp.admin:
+    default: op

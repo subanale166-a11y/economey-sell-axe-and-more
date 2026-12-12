@@ -1,0 +1,19 @@
+file-version: 1
+# /ranks menu: buy ranks with shards. Edit, then run /eco reload.
+# Only ranks listed here can be bought (Media and Owner are given by staff with /rank set).
+# If a player already owns a cheaper bought rank, they only pay the difference.
+# The menu also lists the kits each rank unlocks (set in kits.yml).
+title: "&8Rank Shop"
+
+ranks:
+  vip:
+    price: 500
+    icon: EMERALD
+    perks:
+      - "[VIP] prefix in chat and the tab list"
+  mvp:
+    price: 1500
+    icon: DIAMOND
+    perks:
+      - "[MVP] prefix in chat and the tab list"
+      - "Everything VIP gets"

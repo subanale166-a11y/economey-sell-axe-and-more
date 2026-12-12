@@ -1,0 +1,80 @@
+file-version: 1
+# What each spawner produces. Spawners do NOT spawn mobs: they store drops and XP
+# inside, and you open the menu by right-clicking the spawner with an empty hand.
+# drops format: "MATERIAL|min|max" per spawner per cycle.
+cycle-seconds: 15
+max-stored-per-item: 100000
+mobs:
+  ZOMBIE:
+    xp: 5
+    drops:
+      - "ROTTEN_FLESH|1|2"
+  SKELETON:
+    xp: 5
+    drops:
+      - "BONE|0|2"
+      - "ARROW|0|2"
+  SPIDER:
+    xp: 5
+    drops:
+      - "STRING|0|2"
+      - "SPIDER_EYE|0|1"
+  CAVE_SPIDER:
+    xp: 5
+    drops:
+      - "STRING|0|2"
+  CREEPER:
+    xp: 5
+    drops:
+      - "GUNPOWDER|0|2"
+  ENDERMAN:
+    xp: 5
+    drops:
+      - "ENDER_PEARL|0|1"
+  BLAZE:
+    xp: 10
+    drops:
+      - "BLAZE_ROD|0|1"
+  IRON_GOLEM:
+    xp: 0
+    drops:
+      - "IRON_INGOT|3|5"
+      - "POPPY|0|2"
+  ZOMBIFIED_PIGLIN:
+    xp: 5
+    drops:
+      - "GOLD_NUGGET|0|2"
+      - "ROTTEN_FLESH|0|1"
+  WITCH:
+    xp: 5
+    drops:
+      - "REDSTONE|0|2"
+      - "GLOWSTONE_DUST|0|2"
+      - "SUGAR|0|2"
+  SLIME:
+    xp: 4
+    drops:
+      - "SLIME_BALL|0|2"
+  MAGMA_CUBE:
+    xp: 4
+    drops:
+      - "MAGMA_CREAM|0|1"
+  COW:
+    xp: 3
+    drops:
+      - "BEEF|1|3"
+      - "LEATHER|0|2"
+  PIG:
+    xp: 3
+    drops:
+      - "PORKCHOP|1|3"
+  SHEEP:
+    xp: 3
+    drops:
+      - "MUTTON|1|2"
+      - "WHITE_WOOL|1|1"
+  CHICKEN:
+    xp: 3
+    drops:
+      - "CHICKEN|1|1"
+      - "FEATHER|0|2"

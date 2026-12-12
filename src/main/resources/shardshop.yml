@@ -1,0 +1,125 @@
+file-version: 3
+# /shardshop menu (paid with shards). Edit, then run /eco reload.
+# Items: material, cost, slot, optional enchants "name:level, name:level"
+# Crates: add "rewards" (a list). Each line is   "weight|MATERIAL|amount|enchants"
+#         or money:  "weight|MONEY|amount"      Higher weight = more likely.
+# In game: left-click a crate to spin the roulette, right-click to preview every reward and its chance.
+title: "&5Shard Shop"
+size: 54
+
+items:
+  netherite_helmet:
+    material: NETHERITE_HELMET
+    cost: 150
+    slot: 10
+    enchants: "protection:4, unbreaking:3, mending:1, respiration:3, aqua_affinity:1"
+  netherite_chestplate:
+    material: NETHERITE_CHESTPLATE
+    cost: 240
+    slot: 11
+    enchants: "protection:4, unbreaking:3, mending:1"
+  netherite_leggings:
+    material: NETHERITE_LEGGINGS
+    cost: 210
+    slot: 12
+    enchants: "protection:4, unbreaking:3, mending:1, swift_sneak:3"
+  netherite_boots:
+    material: NETHERITE_BOOTS
+    cost: 150
+    slot: 13
+    enchants: "protection:4, unbreaking:3, mending:1, feather_falling:4, depth_strider:3"
+
+  netherite_sword:
+    material: NETHERITE_SWORD
+    cost: 150
+    slot: 19
+    enchants: "sharpness:5, unbreaking:3, mending:1, fire_aspect:2, looting:3"
+  netherite_pickaxe:
+    material: NETHERITE_PICKAXE
+    cost: 150
+    slot: 20
+    enchants: "efficiency:5, unbreaking:3, mending:1, fortune:3"
+  netherite_axe:
+    material: NETHERITE_AXE
+    cost: 150
+    slot: 21
+    enchants: "sharpness:5, efficiency:5, unbreaking:3, mending:1"
+  netherite_shovel:
+    material: NETHERITE_SHOVEL
+    cost: 100
+    slot: 22
+    enchants: "efficiency:5, unbreaking:3, mending:1"
+  netherite_hoe:
+    material: NETHERITE_HOE
+    cost: 80
+    slot: 23
+    enchants: "efficiency:5, unbreaking:3, mending:1"
+
+  mace:
+    material: MACE
+    cost: 300
+    slot: 28
+    enchants: "density:5, unbreaking:3, mending:1"
+  elytra:
+    material: ELYTRA
+    cost: 250
+    slot: 29
+    enchants: "unbreaking:3, mending:1"
+  bow:
+    material: BOW
+    cost: 120
+    slot: 30
+    enchants: "power:5, punch:2, flame:1, unbreaking:3, mending:1"
+
+  common_crate:
+    material: CHEST
+    name: "&aCommon Crate"
+    cost: 25
+    slot: 37
+    rewards:
+      - "40|MONEY|2000"
+      - "25|DIAMOND|8"
+      - "15|END_CRYSTAL|16"
+      - "10|GOLDEN_APPLE|8"
+      - "7|EXPERIENCE_BOTTLE|32"
+      - "3|TOTEM_OF_UNDYING|1"
+  rare_crate:
+    material: ENDER_CHEST
+    name: "&dRare Crate"
+    cost: 75
+    slot: 38
+    rewards:
+      - "30|MONEY|15000"
+      - "20|NETHERITE_SCRAP|4"
+      - "15|OBSIDIAN|64"
+      - "15|ENCHANTED_GOLDEN_APPLE|4"
+      - "10|TOTEM_OF_UNDYING|3"
+      - "10|DIAMOND_SWORD|1|sharpness:5,unbreaking:3,mending:1,fire_aspect:2"
+  legendary_crate:
+    material: SHULKER_BOX
+    name: "&6&lLegendary Crate"
+    cost: 200
+    slot: 39
+    rewards:
+      - "30|MONEY|100000"
+      - "20|NETHERITE_INGOT|3"
+      - "15|ELYTRA|1|unbreaking:3,mending:1"
+      - "15|MACE|1|density:5,unbreaking:3,mending:1"
+      - "10|NETHERITE_CHESTPLATE|1|protection:4,unbreaking:3,mending:1"
+      - "10|END_CRYSTAL|64"
+
+  sell_axe:
+    action: sellaxe
+    cost: 100
+    slot: 31
+
+  extra_home:
+    material: RED_BED
+    name: "&eExtra Home Slot"
+    action: home
+    slot: 41
+  spawner_shop:
+    material: SPAWNER
+    name: "&6Spawner Shop"
+    opens: spawners
+    slot: 49

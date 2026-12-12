@@ -1,0 +1,77 @@
+file-version: 1
+# /spawnershop menu (paid with shards). Edit, then run /eco reload.
+# Each entry:  spawner: MOB_TYPE, cost: shards, slot: inventory slot
+title: "&5Spawner Shop"
+size: 45
+
+items:
+  zombie:
+    spawner: ZOMBIE
+    cost: 100
+    slot: 10
+  skeleton:
+    spawner: SKELETON
+    cost: 100
+    slot: 11
+  spider:
+    spawner: SPIDER
+    cost: 90
+    slot: 12
+  cave_spider:
+    spawner: CAVE_SPIDER
+    cost: 90
+    slot: 13
+  creeper:
+    spawner: CREEPER
+    cost: 150
+    slot: 14
+  enderman:
+    spawner: ENDERMAN
+    cost: 250
+    slot: 15
+  blaze:
+    spawner: BLAZE
+    cost: 250
+    slot: 16
+  iron_golem:
+    spawner: IRON_GOLEM
+    cost: 300
+    slot: 19
+  zombified_piglin:
+    spawner: ZOMBIFIED_PIGLIN
+    cost: 200
+    slot: 20
+  witch:
+    spawner: WITCH
+    cost: 200
+    slot: 21
+  slime:
+    spawner: SLIME
+    cost: 150
+    slot: 22
+  magma_cube:
+    spawner: MAGMA_CUBE
+    cost: 150
+    slot: 23
+  cow:
+    spawner: COW
+    cost: 60
+    slot: 24
+  pig:
+    spawner: PIG
+    cost: 60
+    slot: 25
+  sheep:
+    spawner: SHEEP
+    cost: 60
+    slot: 28
+  chicken:
+    spawner: CHICKEN
+    cost: 60
+    slot: 29
+
+  back:
+    material: ARROW
+    name: "&cBack to Shard Shop"
+    opens: shards
+    slot: 40
